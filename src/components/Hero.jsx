@@ -3,6 +3,7 @@ import { motion } from "framer-motion";
 import { TbDownload, TbMail, TbBrain, TbCode, TbCpu } from "react-icons/tb";
 import NeuralBackground from "./NeuralBackground";
 import { profile } from "../data";
+import profileImage from "../assets/asmitha.jpeg";
 
 const ROLES = [
   "AI & ML Student",
@@ -127,18 +128,11 @@ export default function Hero() {
             <div className="relative w-full h-full rounded-[2.2rem] glass-strong shadow-glass p-2">
               <div className="w-full h-full rounded-[1.8rem] overflow-hidden bg-gradient-to-br from-violet/30 to-cyan/20 grid place-items-center">
                 {/* Profile photo placeholder */}
-                <svg
-                  viewBox="0 0 200 200"
-                  className="w-3/4 h-3/4 text-ink/70"
-                  fill="none"
-                >
-                  <circle cx="100" cy="76" r="38" fill="currentColor" opacity="0.35" />
-                  <path
-                    d="M30 190c0-42 31-70 70-70s70 28 70 70"
-                    fill="currentColor"
-                    opacity="0.35"
-                  />
-                </svg>
+                <img 
+                src={profileImage}
+                alt="Asmitha" 
+                className="w-full h-full object-cover rounded-[1.8rem]"
+                />
               </div>
             </div>
             <div className="absolute -bottom-4 -right-4 px-4 py-2 rounded-xl glass-strong font-mono text-xs text-cyan shadow-glass">
